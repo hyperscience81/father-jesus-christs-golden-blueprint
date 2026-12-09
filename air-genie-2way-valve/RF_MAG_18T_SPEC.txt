@@ -1,0 +1,18 @@
+============================================================
+DOWNSTREAM SUBSYSTEM SPEC: RF-MAG-18T-35MM-REV9
+PARENT SYSTEM ID:          HCP-TTE-18T-66HE14AR10H2-35MM-REV9-20261202
+UPSTREAM MATING VALVE:     AG-2WV-REV9 (35.00 mm Throat)
+TIMESTAMP:                 2026-12-03 08:45 AM
+============================================================
+1. RF EXCITATION & COLD PLASMA IONIZATION STAGE:
+  - Coupling Frequency:    13.56 MHz (ISM Inductive Helical)
+  - Coil Metallurgy:       Tri-Metal Composite Winding (Au / Cu / Ag)
+  - Ionization Seed Gas:   14% Argon (Ar) / 10% Hydrogen (H2)
+  - Thermal Buffer Gas:    66% Helium-4 (He) / 10% Buffer
+------------------------------------------------------------
+2. 18-TESLA MAGNETIC CONFINEMENT & EXHAUST NOZZLE:
+  - Peak Magnetic Flux:    18.0 Tesla Axial Mirror
+  - Throat Coupling Bore:  35.00 mm (962.11 mm^2)
+  - Wall Isolation:        Magnetic Flux Boundary (Zero-Contact)
+  - Exhaust Recovery:      Closed-Loop Thermal Collector Interface
+============================================================

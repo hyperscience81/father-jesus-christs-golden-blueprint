@@ -1,0 +1,31 @@
+================================================================================
+FINAL MASTER ARCHIVE & MANUFACTURING MANIFEST (REV 15 - COMPLETE)
+================================================================================
+DOCUMENT ID:      HCP-TTE-FINAL-MANIFEST-REV15-20261202
+PROJECT TITLE:    Hydrogen Cold Plasma Turbo-Thrust Engine (Complete Digital,
+                  Analytical, ECU, 3D STL CAD & CNC G-Code Archive)
+AUTHOR / CREATOR: Joseph Daniel Alley (J Alley)
+SEALED TIMESTAMP: 2026-12-03 03:22:53 UTC
+LOCATION:         Scioto Township, Pike County, Ohio, USA
+LICENSE:          Proprietary Technical Disclosure / Defensive Prior Art Record
+TRADEMARKS:       AIR GENIE 2-WAY VALVE | HEMPLAR | R-9 HEMPWOOL
+================================================================================
+
+1. GENERATED MANUFACTURING & CAD FILES (REV 15)
+  [STL 1] Air_Genie_2Way_Valve_Core.stl          (14,016 triangles)
+  [STL 2] Hex_Cassette_Rifled_1of6.stl           (11,952 triangles)
+  [STL 3] JxB_Magnetic_Nozzle_24T.stl            (23,280 triangles)
+  [STL 4] Propellant_Injector_48Orifice_Ring.stl (9,600 triangles)
+  [CNC 1] Hex_Cassette_12Groove_Rifling.nc       (599 lines G-Code)
+
+2. VERIFIED MASTER SPECIFICATIONS SUMMARY
+  Core Architecture:   80 mm eq. bore / 35 mm bi-curved CNC-rifled hex wall
+  Composite & Cryo:    Hemplar armor (62.4x SF) + R-9 HempWool (77 K LN2 / R290)
+  RF Ionization Core:  18 Turns, 160 mm, Base 2.44, 0.1334 in tube, 13.56 MHz
+  Ternary Propellant:  66 He : 14 Ar : 10 H2 via 48x 0.030 mm sonic orifices
+  Intake & Isolation:  AIR GENIE 2-WAY VALVE (0-35 km air -> >35 km closed rocket)
+  Single Engine Perf:  977.57 N (219.77 lbf) @ 1,118.5 m/s | 2,096.6 W DC
+  5-Engine Cluster:    4,887.85 N (1,098.83 lbf) | 10.48 kW DC (+6.72 kW net)
+  1-Cassette Bench:    96.5x450x35 mm | 349.43 W DC target (+252.29 W surplus)
+================================================================================
+SHA-256 INTEGRITY HASH: a337e93503500cdfeee5818f60112f0ef7740b250973e93d98796a44e7d31d6e

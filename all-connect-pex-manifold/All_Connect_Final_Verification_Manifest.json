@@ -1,0 +1,121 @@
+{
+  "system": "ALL CONNECT (TM) Modular Nano-Copper PEX Quick-Connect Manifold",
+  "revision": "REV-2026.12-FINAL-COMPLETE",
+  "panel_dimensions_in": [
+    30.0,
+    30.0,
+    0.75
+  ],
+  "variants": [
+    "AC-PNL-3030-1X16",
+    "AC-PNL-3030-2X16"
+  ],
+  "locked_tolerances_in": {
+    "sliding_dock_and_bore_diametral": "+0.0040/-0.0000",
+    "sliding_dock_and_bore_radial": "+0.0020/-0.0000",
+    "seal_and_press_diametral": "+/-0.0006",
+    "seal_and_press_radial": "+/-0.0003",
+    "combined_stack": 0.0046,
+    "net_span": 0.0034
+  },
+  "standards": [
+    "ASTM F876 / F877",
+    "ASSE/ANSI 1061-2025",
+    "NSF/ANSI/CAN 61, 372 & 42",
+    "ASME B1.1",
+    "SAE AS568",
+    "IPC / UPC"
+  ],
+  "artifacts": [
+    {
+      "filename": "All_Connect_1x16_and_2x16_Coordinate_Schedule.csv",
+      "bytes": 3105,
+      "sha256": "02154e861b9801861cb92e09b656aec291601a0e8edf192d93bac09046fdc9c0"
+    },
+    {
+      "filename": "All_Connect_1x16_and_2x16_Map.png",
+      "bytes": 415302,
+      "sha256": "ce843eda353dbb14bc3472c8ac9237e8a2bc188cd6c3694ad415278ec017da3a"
+    },
+    {
+      "filename": "All_Connect_BOM_and_Tolerances.csv",
+      "bytes": 1485,
+      "sha256": "966d49a188a9b649de8fecb61b980d06615181c92916d5e40a506ab5ee4d32fd"
+    },
+    {
+      "filename": "All_Connect_Bulkhead_1_2in_TOL.stl",
+      "bytes": 19284,
+      "sha256": "51de6d38176da95e170da97a916a0b3a4316ce5964f2a7c3e2aa18aedf0f90f6"
+    },
+    {
+      "filename": "All_Connect_Bulkhead_3_4in_TOL.stl",
+      "bytes": 19284,
+      "sha256": "ea1f47c7692f83fe7cb5283475505abb93183b625e0cc2b5bdb054327e786501"
+    },
+    {
+      "filename": "All_Connect_Bulkhead_Lathe_1_2in_TOL.nc",
+      "bytes": 1219,
+      "sha256": "ef4a37838f3f600cf987aa30c141e9257f3a74f68ba6306705bdf8aecec2a2cf"
+    },
+    {
+      "filename": "All_Connect_Bulkhead_Lathe_3_4in_TOL.nc",
+      "bytes": 1219,
+      "sha256": "f8351c1075893f785692b61cb90f9e67503e942558aba58540236f1197e1380f"
+    },
+    {
+      "filename": "All_Connect_Copper_Dock_1_2in_TOL.stl",
+      "bytes": 19284,
+      "sha256": "bc1a7e222b7089b950d57b310920c7969201b99dbecc96f41b208c40588d4191"
+    },
+    {
+      "filename": "All_Connect_Copper_Dock_3_4in_TOL.stl",
+      "bytes": 19284,
+      "sha256": "41ac9098e02f583e862647f33c4296f2b242002cc08254cef990357e06375cf0"
+    },
+    {
+      "filename": "All_Connect_Filter_Basket_1_2in_TOL.stl",
+      "bytes": 19284,
+      "sha256": "7353e85ccedcfcf9eef40dc55e80a31419183e0d702a6c9b026ae3c3172940cf"
+    },
+    {
+      "filename": "All_Connect_Filter_Basket_3_4in_TOL.stl",
+      "bytes": 19284,
+      "sha256": "1e96f7ca68a4b1f50a61a8a4936f686fb608ee74cad4cb2ad9702963fb82a243"
+    },
+    {
+      "filename": "All_Connect_Final_Master_Blueprint_and_Map.pdf",
+      "bytes": 416581,
+      "sha256": "cbe4ad0800409c5373581194bd71d4c3272321527afe0f3aebf068822bf3eb87"
+    },
+    {
+      "filename": "All_Connect_Junction_Block_18Port_TOL.nc",
+      "bytes": 1035,
+      "sha256": "f505c350ada22d7190175f3ce02101a0c2fde54771cec1bcdf29567053c35e82"
+    },
+    {
+      "filename": "All_Connect_Junction_Block_18Port_TOL.stl",
+      "bytes": 684,
+      "sha256": "d88b37a96a549a3deaa4cad222ebd335e69b8ea0939c87fc62e4c35667ebfd4c"
+    },
+    {
+      "filename": "All_Connect_Panel_Cutout_30x30_1x16_TOL.nc",
+      "bytes": 13635,
+      "sha256": "d28084c4932c2361d3c63636e59aa2498613f77b8c1e8055844589dd30060a68"
+    },
+    {
+      "filename": "All_Connect_Panel_Cutout_30x30_2x16_TOL.nc",
+      "bytes": 14165,
+      "sha256": "13b0b7ef65e10c35a0b5664756ce37c2144b2d68a6f5d7af52e5d5ae171dc769"
+    },
+    {
+      "filename": "All_Connect_Panel_Layout_30x30_TOL.dxf",
+      "bytes": 2814,
+      "sha256": "d1c6bf6aaa7caf95d0695f64fa7b265a993a0f4b138347583afca4c491e999b9"
+    },
+    {
+      "filename": "all_connect_final_generator.py",
+      "bytes": 1212,
+      "sha256": "f269c30f153288a9bc65eb50bae8d6490a043701f7457fd6078cea4c414fdb45"
+    }
+  ]
+}

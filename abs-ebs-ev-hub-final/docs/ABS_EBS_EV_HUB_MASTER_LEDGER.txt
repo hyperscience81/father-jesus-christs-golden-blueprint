@@ -1,0 +1,38 @@
+================================================================================
+  MASTER DESIGN FREEZE LEDGER: ABS-EBS-EV-HUB-2026-1202-FINAL
+================================================================================
+Timestamp:       2026-12-02 11:20:00 EST
+Author / Owner:  J Alley (hyperscience81 — J Alley Handyman, Mechanic & Off-Grid Power)
+Location:        Pike County, Ohio, USA
+Design Status:   CLOSED / LOCKED ARCHITECTURE — NO FURTHER ADVANCES PERMITTED
+License Terms:   PROPRIETARY & CONFIDENTIAL — ALL RIGHTS RESERVED.
+================================================================================
+
+1. ABS/EBS CLOSED-LOOP PNEUMATIC BRAKING & TESLA VALVE (UPB-TV-CV-2026-1202-REV3)
+--------------------------------------------------------------------------------
+  * Mechanical Constants: 1"-14 UNS (1.8143 mm/turn), k = 18.5 N/mm, 0.500 in seat
+    -> Calibration Rate: 38.43 PSI / full turn (3.20 PSI per 30 deg index).
+  * Multi-Class Matrix (Forward Drop < 3.0 PSI | Full Mechanical Reverse Lockout):
+    - PB-01 (Passenger / Light): 100 PSI | <= 1.80 PSI | 0.0468 Turns (16.9 deg) | Di 2.75
+    - PB-02 (Medium Commercial): 110 PSI | <= 2.20 PSI | 0.0572 Turns (20.6 deg) | Di 3.15
+    - PB-03 (Heavy Tractor Cl8): 125 PSI | <= 2.80 PSI | 0.0729 Turns (26.2 deg) | Di 3.60
+    - PB-04 (Multi-Axle Trailer): 120 PSI | <= 2.50 PSI | 0.0651 Turns (23.4 deg) | Di 3.40
+    - PB-05 (Custom High-Output): 135 PSI | <= 2.90 PSI | 0.0755 Turns (27.2 deg) | Di 4.00
+  * Closed-Loop ABS/EBS Capture: Exhaust solenoids route brake release pulses
+    through offset-deflector Tesla valve & opposed spring-ball checks into
+    60-85 PSI secondary accumulators with zero backpressure on brake release.
+
+2. UNIFIED EV CHARGING & SOLID-NODE HUB ASSEMBLY (EV-HUB-UHEH-2026-1202-REV1)
+--------------------------------------------------------------------------------
+  * Core Motor & Busbar: Solid-Node Carbon-Matrix Stator/Rotor + Graphene
+    Thermal Liners + 24-Channel 3-6-9 Tri-Metal Busbar (Au/Cu/Ag) + Tesla Pump.
+  * Dual-Bus 400V / 800V EV Charging (25%-85% SoC Automated Switching, >=95% Eff):
+    - EV-400A: 400V | 75 kWh  | 150A -> 57.0 kW Net DC  (47.4 min Fill)
+    - EV-400B: 400V | 100 kWh | 250A -> 95.0 kW Net DC  (37.9 min Fill)
+    - EV-800A: 800V | 100 kWh | 150A -> 114.0 kW Net DC (31.6 min Fill)
+    - EV-800B: 800V | 150 kWh | 300A -> 228.0 kW Net DC (23.7 min Fill)
+  * Surge Buffer & Wheel Phasing: Nano-Carbon Supercapacitor bank + All-4 Wheel
+    Hub Phasing (freewheel on cruise; 4-hub regen recovery on braking/grades).
+  * Pneumatic Expander Link: 65%-efficient micro-expander converts 60-85 PSI
+    ABS/EBS accumulator air into 2.9 Wh (5G), 7.6 Wh (10G), 18.0 Wh (20G) DC.
+================================================================================

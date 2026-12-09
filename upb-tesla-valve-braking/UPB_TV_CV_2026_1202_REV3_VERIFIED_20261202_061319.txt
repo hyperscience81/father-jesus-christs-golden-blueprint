@@ -1,0 +1,59 @@
+================================================================================
+  MASTER ENGINEERING LEDGER: PNEUMATIC BRAKING & CLOSED-LOOP ENERGY SYSTEM
+================================================================================
+Document ID:     UPB-TV-CV-2026-1202-REV3
+Timestamp:       2026-12-02 06:13:19 EST
+Author / Owner:  J Alley (J Alley Handyman, Mechanic & Off-Grid Power)
+Location:        Pike County, Ohio, USA
+License Terms:   PROPRIETARY & CONFIDENTIAL — ALL RIGHTS RESERVED.
+                 Protected Technical Architecture & Calibration Ledger.
+                 Unauthorized reproduction, distribution, commercial use, or
+                 modification is strictly prohibited without written consent.
+System Scope:    Unified Pneumatic + Electronic ABS/EBS Actuation, Passive Tesla
+                 Manifold & Closed-Loop Exhaust Pressure Retention System
+Target Spec:     Forward Pressure Drop < 3.0 PSI | Full Mechanical Lockout
+================================================================================
+
+1. LOCKED MECHANICAL & FLUID SOLVER CONSTANTS
+--------------------------------------------------------------------------------
+  Adjuster Thread Pitch:   1"-14 UNS Fine Thread (1.8143 mm/turn)
+  Check Spring Rate (k):   18.5 N/mm
+  Ball Seat Diameter:      0.500 in
+  Calibration Rate:        38.43 PSI / full turn
+  Primary Conduit Core:    Offset-deflector Tesla valve (acoustic/hammer damper)
+  Secondary Lockout:       Opposed spring-ball check assembly (zero backflow)
+
+2. MULTI-CLASS MANIFOLD & MECHANICAL CALIBRATION MATRIX (PB-01 TO PB-05)
+--------------------------------------------------------------------------------
+ID     Platform Category        Op PSI   Crack/Drop  Turns    Comp (mm)  Angle   Di
+--------------------------------------------------------------------------------
+PB-01  Passenger / Light Duty   100.0    <= 1.80     0.0468   0.0850     16.9  ° 2.75
+PB-02  Medium Commercial Truck  110.0    <= 2.20     0.0572   0.1039     20.6  ° 3.15
+PB-03  Heavy Tractor (Class 8)  125.0    <= 2.80     0.0729   0.1322     26.2  ° 3.60
+PB-04  Multi-Axle Trailer       120.0    <= 2.50     0.0651   0.1180     23.4  ° 3.40
+PB-05  Custom / High-Output     135.0    <= 2.90     0.0755   0.1369     27.2  ° 4.00
+--------------------------------------------------------------------------------
+
+3. DUAL-MODE SYSTEM ARCHITECTURE & COMMISSIONING NOTES
+--------------------------------------------------------------------------------
+  * Forward Path: Supply air routes through the tuned Tesla valve core to smooth
+    pressure spikes and suppress pneumatic hammer during rapid ABS/EBS pulsing.
+  * Reverse Isolation: Opposed spring-ball checks seat instantly under reverse
+    pressure differentials to isolate wet/dry air reservoirs from line blowback.
+  * Electronic Sync: High-speed proportional solenoids mount downstream of the
+    passive Tesla manifold for electronic brake distribution without back-surge.
+  * Bench Verification Order: Verify seat cleanliness -> Zero adjuster to tactile
+    ball contact -> Index to class angle -> Hydro/pneumatic crack test at Op PSI.
+
+4. CLOSED-LOOP ABS/EBS EXHAUST CAPTURE & PRESSURE RETENTION
+--------------------------------------------------------------------------------
+  * Exhaust Capture Routing: ABS/EBS exhaust ports route into a closed-loop
+    recovery manifold through the Tesla valve + opposed check assembly instead
+    of venting to atmosphere.
+  * Pressure Retention Lockout: Check valves tuned to class crack pressures
+    (1.80 to 2.90 PSI) trap exhausted air in a secondary accumulator without
+    impeding rapid brake-chamber release.
+  * Cascade & Reuse: Transducers hold target recovery PSI bands (60-85 PSI) via
+    proportional solenoids, routing retained pressure to auxiliary pneumatic
+    loads or a pneumatic-to-electric expander generator.
+================================================================================

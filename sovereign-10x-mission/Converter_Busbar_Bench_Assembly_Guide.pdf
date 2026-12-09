@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1773 >>
+stream
+BT
+/F1 10 Tf
+45 750 Td
+14 TL
+(MASTER ENGINEERING SPECIFICATION: 48V TO 400V / 24 KW CONVERTER) Tj T*
+(================================================================) Tj T*
+(Architecture: 6-Module Parallel Isolated Step-Up \(24.0 kHz\)) Tj T*
+(Input Rail: 48.0 V Nominal DC \(520.8 A Total / 86.8 A per Module\)) Tj T*
+(Output DC Bus: 400.0 V Nominal, 420.0 V Clamp, 60.0 A Max \(24.0 kW\)) Tj T*
+(Energy Buffer: 1.0 F to 10.0 F Series-Balanced EDLC Bank) Tj T*
+() Tj T*
+(1. PRIMARY SWITCHGEAR & GATE DRIVE \(24.0 KHZ\)) Tj T*
+( - MOSFETs: 24x Infineon IRFB4110PBF \(100 V, Q_G=150 nC, 4/mod\)) Tj T*
+( - Drivers: TI UCC21520 / Si8274 \(12 V, 2.0 Ohm gate R, 200 ns deadtime\)) Tj T*
+( - Decoupling: 2.2 uF / 100 V film cap + 15 nF / 0.20 Ohm snubber) Tj T*
+() Tj T*
+(2. TRANSFORMER & 650 V SIC RECTIFIERS) Tj T*
+( - Core & Ratio: 1:9.33 \(2T pri : 19T sec\) on VITROPERM 500F \(2.0 cm2\)) Tj T*
+( - Litz Wire: 36 AWG \(0.127 mm\) multi-strand \(0.427 mm skin depth\)) Tj T*
+( - Rectifiers: 12x Infineon IDW40G65C5 \(650 V / 40 A, 180 W total loss\)) Tj T*
+() Tj T*
+(3. SILVER-INLAID BUSBARS & TORQUE SCHEDULE \(70 C\)) Tj T*
+( - Primary Bar \(0.250 x 2.000 in\): 3x 0.375 x 0.005 in Ag | 19.45 uOhm) Tj T*
+(   Torque: 316 SS 3/8-16 bolts + Belleville washers @ 240 in-lbs) Tj T*
+( - Secondary Bar \(0.125 x 0.750 in\): 1x 0.375 x 0.005 in Ag | 103.55 uOhm) Tj T*
+(   Torque: 316 SS 5/16-18 bolts + Belleville washers @ 132 in-lbs) Tj T*
+( - Bonding: Sn96.5/Ag3.5 eutectic solder @ 221 C \(430 F\), 0.0005 in proud) Tj T*
+() Tj T*
+(4. TOROIDAL CORE WINDOW FILL FACTOR) Tj T*
+( - Total Insulated Conductor Area: 181.09 mm2 per module) Tj T*
+( - Minimum Core ID \(40% Fill Ceiling\): 24.0 mm) Tj T*
+( - Standard 40 mm ID Core Fill: 14.4% | 50 mm ID Core Fill: 9.2%) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002066 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2136
+%%EOF

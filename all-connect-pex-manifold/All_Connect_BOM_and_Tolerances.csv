@@ -1,0 +1,10 @@
+Part_Number,Component_Name,Qty_1x16,Qty_2x16,Material_Spec,Critical_Tolerance,Pressure_Temp_Rating,Standard
+AC-PNL-3030-075,All Connect 30x30x0.750 Panel,1,1,Marine HDPE / 6061-T6 / Hemp-Carbon,+0.0040/-0.0000 Bores,Structural Rated,ASTM / IPC
+AC-BLK-075-NC,3/4 in Nano-Copper PEX Bulkhead,1,2,C69300 Lead-Free Eco-Brass,0.2540+0.0040 Dock / +/-0.0003 Rad Seal,200 PSI @ 73F / 100 PSI @ 180F,ASTM F876 / ASSE 1061
+AC-BLK-050-NC,1/2 in Nano-Copper PEX Bulkhead,16,16,C69300 Lead-Free Eco-Brass,0.1915+0.0040 Dock / +/-0.0003 Rad Seal,200 PSI @ 73F / 100 PSI @ 180F,ASTM F876 / ASSE 1061
+AC-VLV-075-1L,3/4 in 1-Lever Quarter-Turn Shut-Off,1,2,C69300 Brass / PTFE Seats,Full-Port 90-Deg Throw,250 PSI WOG,NSF/ANSI 61 & 372
+AC-VLV-050-1L,1/2 in 1-Lever Quarter-Turn Shut-Off,16,16,C69300 Brass / PTFE Seats,Full-Port 90-Deg Throw,250 PSI WOG,NSF/ANSI 61 & 372
+AC-JNC-18P-NC,18-Port SharkBite-Style Junction Block,1,1,C69300 Body + C11000 Copper Core,+0.0040 Dock / +/-0.0006 Seat,200 PSI @ 73F / 100 PSI @ 180F,ASSE 1061-2025 / NSF 61
+AC-FLT-100M-SS,Front-Serviceable 100-Mesh Sintered Filter,2,2,316L SS + Nano-Copper (150 um),+/-0.0003 Rad Press Seat,200 PSI Differential,NSF/ANSI 42 & 61
+AC-ORG-EPDM,Dual Radial O-Ring & Grab Ring Kit,17,18,70-Duro NSF EPDM + 316SS Teeth,AS568-114 / AS568-118 (+/-0.0003 Rad),200 PSI / 400 PSI Burst,SAE AS568 / ASSE 1061
+AC-CAP-075-SB,3/4 in Push-To-Connect Isolation Cap,0,1,C69300 Eco-Brass + EPDM,AS568-118 Radial Seal,200 PSI Rated,ASSE 1061-2025

@@ -1,0 +1,31 @@
+{
+  "record_type": "PUBLIC_OPEN_SOURCE_PRIOR_ART_TIMESTAMP_SEAL",
+  "declaration": "Anti-patent / non-exclusive open-source release for anyone; public internet timestamp witness record",
+  "author": "Joseph Daniel Alley (Joseph D. Alley)",
+  "location_anchor": "Pike County, OH 45661",
+  "timestamp_est": "2026-12-05T11:28:00-05:00",
+  "timestamp_utc": "2026-12-05T16:28:00Z",
+  "licenses": {
+    "hardware_cad_cnc": "CERN-OHL-P-2.0 / CERN-OHL-S-2.0",
+    "documentation_schematics": "CC BY-SA 4.0",
+    "software_firmware": "MIT / Apache-2.0"
+  },
+  "operational_lock": "ZERO_LAG | TRUE_SIMULTANEOUS_EQUILIBRIUM | TRUE_DYNAMIC_EQUILIBRIUM | STABLE_CONCURRENT_LOCK",
+  "covered_archives": [
+    {
+      "filename": "ehd_vortex_final_complete_archive_2026_12_05.zip",
+      "bytes": 5545,
+      "sha256": "d5c1462d46cfd42b6c932f8845f5bdec62c82fd6c547936c7adb2727bda13368"
+    },
+    {
+      "filename": "ehd_vortex_v29_master_compiled_release.zip",
+      "bytes": 9496,
+      "sha256": "58a0d5c2a66f02892c1b11d71bd031fa554c293bb2c8fb310552f2d326facf9e"
+    },
+    {
+      "filename": "ehd_vortex_variants_34ft_64ft_cad_cnc_v24_1.zip",
+      "bytes": 5608,
+      "sha256": "0c5b107840fd3bcd0afb3b025776df79f2caab695b4852efcdc613cdf51600ea"
+    }
+  ]
+}

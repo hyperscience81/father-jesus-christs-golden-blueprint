@@ -1,0 +1,25 @@
+Feature_ID,Variant_Support,Tier,Port_Size,Cutout_Dia_in,Tolerance_in,X_in,Y_in,Valve_Type,Governing_Standard
+MNT-01,1x16 & 2x16,Perimeter,1/4-20,0.2810,+0.0040/-0.0000,1.2500,1.2500,Corner Mount,ASME B1.1
+MNT-02,1x16 & 2x16,Perimeter,1/4-20,0.2810,+0.0040/-0.0000,28.7500,1.2500,Corner Mount,ASME B1.1
+MNT-03,1x16 & 2x16,Perimeter,1/4-20,0.2810,+0.0040/-0.0000,1.2500,28.7500,Corner Mount,ASME B1.1
+MNT-04,1x16 & 2x16,Perimeter,1/4-20,0.2810,+0.0040/-0.0000,28.7500,28.7500,Corner Mount,ASME B1.1
+TRK-A-1X16,1x16 Only,Tier 1 Main,3/4 in CTS,1.3850,+0.0040/-0.0000,15.0000,24.5000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+TRK-A-2X16,2x16 Only,Tier 1 Main,3/4 in CTS,1.3850,+0.0040/-0.0000,9.0000,24.5000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+TRK-B-2X16,2x16 Only,Tier 1 Main,3/4 in CTS,1.3850,+0.0040/-0.0000,21.0000,24.5000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+JNC-CTR,1x16 & 2x16,Tier 2 Bus,18-Port Block,22.0x3.6,-,+/-0.0006 Seat,15.0000,16.0000,Dual 100-Mesh Sintered Filter,NSF/ANSI 61 / 372 / 42
+BRN-01,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,4.5000,7.4000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-02,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,7.5000,7.4000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-03,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,10.5000,7.4000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-04,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,13.5000,7.4000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-05,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,16.5000,7.4000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-06,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,19.5000,7.4000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-07,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,22.5000,7.4000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-08,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,25.5000,7.4000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-09,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,4.5000,4.2000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-10,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,7.5000,4.2000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-11,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,10.5000,4.2000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-12,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,13.5000,4.2000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-13,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,16.5000,4.2000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-14,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,19.5000,4.2000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-15,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,22.5000,4.2000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061
+BRN-16,1x16 & 2x16,Tier 3 Branch,1/2 in CTS,1.1350,+0.0040/-0.0000,25.5000,4.2000,1-Lever Quarter-Turn Ball,ASTM F876 / ASSE 1061

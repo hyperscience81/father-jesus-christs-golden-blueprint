@@ -1,0 +1,184 @@
+solid CLHL_4466_Unit_Cell
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 0.000000 2.250000 1.100000
+      vertex 0.000000 -2.250000 1.100000
+      vertex 100.000000 -2.250000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 0.000000 2.250000 1.100000
+      vertex 100.000000 -2.250000 1.563000
+      vertex 100.000000 2.250000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 -1.000000
+    outer loop
+      vertex 0.000000 2.250000 -1.100000
+      vertex 100.000000 -2.250000 -0.637000
+      vertex 0.000000 -2.250000 -1.100000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 -1.000000
+    outer loop
+      vertex 0.000000 2.250000 -1.100000
+      vertex 100.000000 2.250000 -0.637000
+      vertex 100.000000 -2.250000 -0.637000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 98.267949 -1.000000 1.463000
+      vertex 101.732051 1.000000 1.463000
+      vertex 51.732051 87.603000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 98.267949 -1.000000 1.463000
+      vertex 51.732051 87.603000 1.463000
+      vertex 48.267949 85.603000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -1.948557 1.125000 1.100000
+      vertex 1.948557 -1.125000 1.100000
+      vertex 51.948557 85.478000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -1.948557 1.125000 1.100000
+      vertex 51.948557 85.478000 1.563000
+      vertex 48.051443 87.728000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 50.000000 84.603000 1.463000
+      vertex 50.000000 88.603000 1.463000
+      vertex -50.000000 88.603000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 50.000000 84.603000 1.463000
+      vertex -50.000000 88.603000 1.463000
+      vertex -50.000000 84.603000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -1.948557 -1.125000 1.100000
+      vertex 1.948557 1.125000 1.100000
+      vertex -48.051443 87.728000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -1.948557 -1.125000 1.100000
+      vertex -48.051443 87.728000 1.563000
+      vertex -51.948557 85.478000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -48.267949 85.603000 1.463000
+      vertex -51.732051 87.603000 1.463000
+      vertex -101.732051 1.000000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -48.267949 85.603000 1.463000
+      vertex -101.732051 1.000000 1.463000
+      vertex -98.267949 -1.000000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 0.000000 -2.250000 1.100000
+      vertex 0.000000 2.250000 1.100000
+      vertex -100.000000 2.250000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 0.000000 -2.250000 1.100000
+      vertex -100.000000 2.250000 1.563000
+      vertex -100.000000 -2.250000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -98.267949 1.000000 1.463000
+      vertex -101.732051 -1.000000 1.463000
+      vertex -51.732051 -87.603000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -98.267949 1.000000 1.463000
+      vertex -51.732051 -87.603000 1.463000
+      vertex -48.267949 -85.603000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 1.948557 -1.125000 1.100000
+      vertex -1.948557 1.125000 1.100000
+      vertex -51.948557 -85.478000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 1.948557 -1.125000 1.100000
+      vertex -51.948557 -85.478000 1.563000
+      vertex -48.051443 -87.728000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -50.000000 -84.603000 1.463000
+      vertex -50.000000 -88.603000 1.463000
+      vertex 50.000000 -88.603000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex -50.000000 -84.603000 1.463000
+      vertex 50.000000 -88.603000 1.463000
+      vertex 50.000000 -84.603000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 1.948557 1.125000 1.100000
+      vertex -1.948557 -1.125000 1.100000
+      vertex 48.051443 -87.728000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 1.948557 1.125000 1.100000
+      vertex 48.051443 -87.728000 1.563000
+      vertex 51.948557 -85.478000 1.563000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 48.267949 -85.603000 1.463000
+      vertex 51.732051 -87.603000 1.463000
+      vertex 101.732051 -1.000000 1.463000
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 1.000000
+    outer loop
+      vertex 48.267949 -85.603000 1.463000
+      vertex 101.732051 -1.000000 1.463000
+      vertex 98.267949 1.000000 1.463000
+    endloop
+  endfacet
+endsolid CLHL_4466_Unit_Cell

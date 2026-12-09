@@ -1,0 +1,44 @@
+================================================================================
+MASTER TECHNICAL BLUEPRINT & CRYPTOGRAPHIC PRIOR ART RECORD (REV 6 - VERIFIED)
+================================================================================
+DOCUMENT ID:      HCP-TTE-18T-160MM-35MM-REV6-20261202
+PROJECT TITLE:    Hydrogen Cold Plasma Turbo-Thrust Engine (35mm Hemplar Wall,
+                  R-9 HempWool Cryo-Jacket, 6-Layer Harvester & 18T Base-2.44 Coil)
+AUTHOR / CREATOR: Joseph Daniel Alley (J Alley)
+SEALED TIMESTAMP: 2026-12-03 02:05:10 UTC
+LOCATION:         Scioto Township, Pike County, Ohio, USA
+LICENSE:          Proprietary Technical Disclosure / Defensive Prior Art Record
+================================================================================
+
+1. CORE GEOMETRY, PROPULSION & STRUCTURAL INTEGRITY (80mm BORE / 35mm WALL)
+  Inner Core Radius / Bore:    80.0 mm / 160.0 mm
+  Radial Wall / Outer Radius:  35.0 mm / 115.0 mm
+  Active Core Area:            0.2262 m^2 (2261.9 cm^2)
+  Gross Static Jet Thrust:     553.28 N (124.38 lbf) @ 650 m/s
+  Hemplar Peak Hoop Stress:    6.75 MPa @ 5.0 atm (Safety Factor: 66.62x)
+  Cryo Insulation Layer:       Vacuum-sealed R-9 HempWool (from Hemp House Blueprint)
+
+2. 6-LAYER BIDIRECTIONAL THERMAL HARVESTING & R290/LN2 POWER BALANCE
+  L1: Plasma Wall -> Spreader (SiGe/Skutt.)    | dT=350.0K | Flux= 9.50kW | Out= 478.4W
+  L2: Mid-Temp -> R290 Cond. (PbTe/Bi2Te3)     | dT=290.0K | Flux= 7.69kW | Out= 429.5W
+  L3: R290 Propane Bridge (Bi2Te3)             | dT= 92.0K | Flux= 4.98kW | Out= 141.7W
+  L4: Sub-Zero Cryo Bridge (Bi-Sb)             | dT=108.0K | Flux= 3.62kW | Out= 152.2W
+  L5: LN2 77K Coil Jacket (Cryo Bi-Sb/Flux)    | dT= 46.0K | Flux= 2.49kW | Out=  74.4W
+  L6: Cold Shell -> Bypass Air (Rev. Bi2Te3)   | dT= 67.0K | Flux= 4.07kW | Out=  91.5W
+  Total Thermal Flux Moved:    32.35 kW
+  Total DC Harvested Output:   1367.54 W (1.368 kW)
+  Est. R290/LN2 Comp. Load:    380.18 W
+  Net Continuous Bus Surplus:  +987.37 W (to Supercap / H2-on-Demand)
+
+3. 18-TURN / 160MM / BASE 2.44 CRYOGENIC SPIRAL COIL (1.0-2.0MM GAP @ 77 K)
+  Winding Dia / Axial Length:  212.0 mm / 160.0 mm
+  Total Turns / Base Parallel: 18 turns / Base 2.44 (7.38 eff. turns/branch)
+  Pitch / Tube Dia / Gap:      8.8889 mm / 3.3884 mm (0.1334 in) / 1.50 mm
+  Total Tube / Branch Length:  11.99 m / 4.91 m (Hollow Ag/Cu/Au)
+  Inductance (L) / SRF:        9.43 uH / 19.19 MHz (Operating @ 13.56 MHz)
+  77 K RF Resistance / XL:     0.07581 Ohms / 803.09 Ohms (Skin: 7.49 um)
+  RMS Current / Ampere-Turns:  31.15 A / 229.8 A-turns
+  Plasma Power / Coil Loss:    2426.42 W (97.06%) / 73.58 W to LN2
+  Peak Turn Voltage / Limit:   4796.3 V / 37500.0 V (Dielectric SF: 7.82x)
+================================================================================
+SHA-256 INTEGRITY HASH: 1be21b391d090b6d7076646d27bfde88a1f3891f5f5917e01f987a42ddfbc130

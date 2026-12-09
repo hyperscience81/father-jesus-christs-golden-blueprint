@@ -1,0 +1,35 @@
+================================================================================
+SIMULTANEOUS 5-ENGINE CLUSTER & 1-CASSETTE BENCH RIG SPECIFICATION (REV 13)
+================================================================================
+DOCUMENT ID:      HCP-TTE-CLUSTER5-BENCH1-REV13-20261202
+AUTHOR / CREATOR: Joseph Daniel Alley (J Alley)
+SEALED TIMESTAMP: 2026-12-03 03:15:43 UTC
+LOCATION:         Scioto Township, Pike County, Ohio, USA
+LICENSE:          Proprietary Technical Disclosure / Defensive Prior Art Record
+================================================================================
+
+TRACK A: 5-ENGINE CLUSTER ARCHITECTURE (1 CENTER + 4 RADIAL THRUSTERS)
+  Cluster Configuration:       5x Rev-12 Bi-Curved Rifled Hex Engines (66:14:10 He/Ar/H2)
+  Cluster Nacelle Envelope:    812.0 mm (31.97 in) outer cluster diameter
+  Combined Mass Flow Rate:     4.3700 kg/s (4.25 kg/s air + 120.0 g/s He/Ar/H2)
+  Combined Static Jet Thrust:  4,887.85 N (1,098.83 lbf) @ 1,118.5 m/s
+  Combined 6-Layer DC Harvest: 10.48 kW (10,483.0 W)
+  Combined Bus Surplus:        +6.72 kW (after 5x R290/LN2, Mag-Nozzle & ECU)
+  Total 5-Core RF Drive Draw:  12.50 kW gross -> 5.78 kW net from Supercap bus
+  Cluster Vector Control:      Differential magnetic nozzle current throttling (no gimbals)
+
+TRACK B: 1-CASSETTE SUBSCALE BENCHTOP TEST RIG (1/6 HEXAGONAL WALL SEGMENT)
+  Test Article Dimensions:     96.5 mm inner chord x 450.0 mm length x 35.0 mm radial stack
+  Rifled Face Surface Area:    0.05908 m^2 (590.8 cm^2 | 12 CNC helical grooves)
+  TEG Module Count (per Layer):20x flat 45x45 mm tiles (2x10 array) + indium foil pads
+  Cassette Thermal Flux:       8.03 kW (+700C cartridge heater block -> 77 K LN2 sink)
+  Target DC Harvest Output:    349.43 W continuous (Net surplus: +252.29 W)
+  Bench Rig BOM Checklist:
+    1. 1x CNC-rifled concave Alumina (Al2O3) inner tile (4.5 mm, 12 mm scallop)
+    2. 2x Pressed Hemplar structural plates (3.0 mm inner + 3.0 mm convex outer)
+    3. 1x Vacuum-sealed R-9 HempWool cryogenic blanket + metallized Kapton vapor wrap
+    4. 1x Milled aluminum R290/LN2 dual-loop cold plate + 4x Ti-6Al-4V clamping bars
+    5. 6x Independent MPPT boost converters -> 48 V / 3000 F Supercapacitor bank
+    6. Fiber-optic K-type/RTD thermal logger running HCP_TTE_ECU_Rev11.py
+================================================================================
+SHA-256 INTEGRITY HASH: 3f5ad7d812f4283923edb2a7b4a522d0c88f4fd11c0b8adee152679e882849bf

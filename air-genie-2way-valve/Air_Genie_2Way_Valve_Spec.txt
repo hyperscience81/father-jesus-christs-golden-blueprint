@@ -1,0 +1,23 @@
+============================================================
+COMPONENT SPECIFICATION: Air Genie 2-Way Valve (AG-2WV-REV9)
+PARENT SYSTEM ID:        HCP-TTE-18T-66HE14AR10H2-35MM-REV9-20261202
+TIMESTAMP:               2026-12-03 08:21 AM
+============================================================
+1. VALVE ARCHITECTURE & FLOW DYNAMICS:
+  - Topology:          Symmetrical Dual-Loop Valvular Conduit
+  - Moving Parts:      0 (Solid-State Fluidic Diode)
+  - Target Diodicity:  42.5:1 (Reverse/Forward Impedance)
+  - Primary Function:  2-Way Intake Regulation & Blowback Isolation
+------------------------------------------------------------
+2. PLASMA JET TRANSITION INTERFACE:
+  - Nozzle Throat ID:  35.00 mm
+  - Throat Area:       962.11 mm^2
+  - Confinement Field: 18.0 Tesla
+  - Transition Stage:  RF Ionization -> Magnetic Nozzle Exhaust
+------------------------------------------------------------
+3. PROPELLANT & WORKING GAS MIXTURE:
+  - Helium-4 (He)     : 66%
+  - Argon (Ar)        : 14%
+  - Hydrogen (H2)     : 10%
+  - Buffer/Air        : 10%
+============================================================
