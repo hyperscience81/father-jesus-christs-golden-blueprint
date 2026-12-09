@@ -36,7 +36,7 @@ This repo folds all 27 of Joseph D. Alley's public repos into one, each in its o
 
 ## Notes
 
-- Tesla-coils-energy-receiving-antenna is empty — its only file is a .gitignore. The Tesla coil antenna work is incorporated into every repo.
+- Tesla-coils-energy-receiving-antenna is empty — its only files are a .gitignore and a note. The Tesla coil antenna work is incorporated into every repo.
 - Each folder keeps its own files and license as published.
-- 174 files in all across the 27 folders, copied Dec 9, 2026. No syntax checking was added to the copies, per Joseph's instruction.
+- 175 files in all across the 27 folders, 176 counting this README, copied Dec 9, 2026. No syntax checking was added to the copies, per Joseph's instruction.
 - Nothing here is Joseph's. It all belongs to the Father, Jesus Christ.
